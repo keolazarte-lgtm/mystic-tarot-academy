@@ -1,0 +1,94 @@
+{
+  "books": [
+    {
+      "id": "jodorowsky-via-tarot",
+      "title": "La vía del Tarot",
+      "author": "Alejandro Jodorowsky",
+      "emoji": "📘",
+      "year": 2004,
+      "summary": "Una de las obras más completas sobre el Tarot de Marsella. Jodorowsky, artista y pensador chileno, presenta al tarot como una herramienta de autoconocimiento y transformación personal. Junto con Marianne Costa, desarrolla un sistema interpretativo profundo donde cada carta es un arquetipo psicológico y espiritual. El libro enseña a leer el tarot como un mapa del alma, no como un sistema adivinatorio.",
+      "topics": [
+        "Tarot de Marsella en profundidad",
+        "El viaje del Loco como camino iniciático",
+        "Interpretación psicológica de los arcanos",
+        "Tiradas terapéuticas",
+        "Relación entre tarot y psicomagia"
+      ],
+      "verified": true,
+      "notes": "Libro real y muy recomendado. Autor verificado (Alejandro Jodorowsky, 1929-2024)."
+    },
+    {
+      "id": "ubaldo-llaves-tarot",
+      "title": "Las llaves del Tarot",
+      "author": "Óscar Ubaldo",
+      "emoji": "🔑",
+      "year": null,
+      "summary": "Obra de referencia en español sobre el tarot práctico. Ofrece claves interpretativas directas para cada carta, con enfoque en lecturas reales con consultantes. Incluye correspondencias astrológicas, numerológicas y cromáticas. Es un libro más práctico que teórico, ideal para quienes quieren empezar a leer de inmediato.",
+      "topics": [
+        "Claves de interpretación rápida",
+        "Correspondencias astrológicas",
+        "Numerología aplicada al tarot",
+        "Lecturas para consultantes reales",
+        "Tiradas clásicas explicadas"
+      ],
+      "verified": "partial",
+      "notes": "PLACEHOLDER: Verificar la existencia y autoría exacta antes de recomendar. El brief lo menciona pero no se pudo verificar al 100%. Si el autor no existe o el libro no se encuentra, eliminar esta entrada y reemplazar por un libro verificado."
+    },
+    {
+      "id": "berti-mundo-magico",
+      "title": "El mundo mágico del Tarot",
+      "author": "Giordano Berti",
+      "emoji": "🌟",
+      "year": null,
+      "summary": "Giordano Berti es uno de los mayores historiadores del tarot vivos. Esta obra explora la historia del tarot desde sus orígenes italianos hasta la actualidad, con documentación rigurosa y más de 600 imágenes de mazos históricos. Es ideal para quienes quieren entender de dónde viene el tarot, qué mazos existen y cómo ha evolucionado.",
+      "topics": [
+        "Historia documentada del tarot",
+        "Mazos históricos con imágenes",
+        "Visconti-Sforza, Marsella, Rider-Waite",
+        "Simbolismo comparado",
+        "El tarot en diferentes tradiciones"
+      ],
+      "verified": true,
+      "notes": "Giordano Berti es autor real y reconocido historiador del tarot italiano. La obra específica mencionada en el brief puede tener variaciones en el título exacto — verificar edición disponible."
+    },
+    {
+      "id": "placeholder-1",
+      "title": "[Tu libro favorito de tarot]",
+      "author": "[Autor]",
+      "emoji": "📖",
+      "year": null,
+      "summary": "PLACEHOLDER — Agregá acá un libro que hayas leído y te haya servido. Describí brevemente de qué trata y qué aprendiste.",
+      "topics": [
+        "Agregá los temas principales",
+        "Que se aprende en este libro"
+      ],
+      "verified": false,
+      "notes": "Esta entrada es un PLACEHOLDER para que agregues tus propios libros. Editá data/books.json para reemplazar."
+    },
+    {
+      "id": "placeholder-2",
+      "title": "[Otro libro recomendado]",
+      "author": "[Autor]",
+      "emoji": "📚",
+      "year": null,
+      "summary": "PLACEHOLDER — Agregá más libros que conozcas.",
+      "topics": [
+        "Temas del libro"
+      ],
+      "verified": false,
+      "notes": "Placeholder para que completes."
+    }
+  ],
+  "additional_resources": [
+    {
+      "name": "Wikipedia: Tarot",
+      "url": "https://es.wikipedia.org/wiki/Tarot",
+      "description": "Artículo enciclopédico con historia, estructura y referencias académicas."
+    },
+    {
+      "name": "Wikipedia: Rider-Waite Tarot",
+      "url": "https://es.wikipedia.org/wiki/Tarot_Rider-Waite",
+      "description": "Sobre el mazo más popular del mundo, creado en 1909."
+    }
+  ]
+}

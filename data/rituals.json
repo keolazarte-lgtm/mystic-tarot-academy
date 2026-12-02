@@ -1,0 +1,312 @@
+{
+  "rituals": [
+    {
+      "id": "endulzamiento",
+      "name": "Endulzamiento",
+      "emoji": "🍯",
+      "category": "Endulzamiento",
+      "category_emoji": "🍯",
+      "summary": "Para dulcificar una relación, atraer a alguien o mejorar vínculos existentes.",
+      "materials": [
+        "Miel pura (la más natural posible)",
+        "Canela en polvo",
+        "Azúcar blanca",
+        "Vasija pequeña de vidrio o cerámica",
+        "Papel blanco sin líneas",
+        "Lápiz o bolígrafo",
+        "Vela rosa o blanca"
+      ],
+      "steps": [
+        "Escribí en el papel el nombre de la persona (o la situación) que querés endulzar, tres veces.",
+        "Doblá el papel en tres partes, siempre hacia ti (atracción).",
+        "Colocá el papel en el fondo de la vasija.",
+        "Cubrí el papel con miel hasta que quede completamente tapado.",
+        "Espolvoreá canela por encima (la canela acelera).",
+        "Encendé la vela rosa al lado de la vasija.",
+        "Mientras la vela arde, visualizá la relación dulce y armoniosa.",
+        "Cuando la vela se consuma, tapá la vasija y guardala en un lugar oscuro por 7 días.",
+        "Después de 7 días, enterrá el contenido en una planta o en la tierra."
+      ],
+      "warnings": [
+        "Intención positiva OBLIGATORIA: el endulzamiento es para mejorar vínculos, no para manipular.",
+        "Nunca uses este ritual para dañar o forzar la voluntad de alguien.",
+        "Si la persona no quiere estar con vos, el ritual no funcionará (ni debe funcionar).",
+        "Respetá el libre albedrío siempre."
+      ],
+      "best_time": "Viernes (día de Venus), preferentemente con Luna Creciente o Llena."
+    },
+    {
+      "id": "limpieza-energetica",
+      "name": "Limpieza Energética Personal",
+      "emoji": "🌬️",
+      "category": "Limpieza",
+      "category_emoji": "🧹",
+      "summary": "Para eliminar energías densas acumuladas y renovar tu campo áurico.",
+      "materials": [
+        "Palo santo o salvia blanca",
+        "Cuarzo transparente (opcional)",
+        "Vela blanca",
+        "Cuenco con agua",
+        "Pizas de sal marina"
+      ],
+      "steps": [
+        "Encendé la vela blanca en el centro de la habitación.",
+        "Colocá el cuenco con agua y sal cerca de vos.",
+        "Encendé el palo santo o salvia hasta que humee.",
+        "Pasá el humo alrededor de tu cuerpo, empezando por la cabeza y bajando.",
+        "Concentrate en la sensación de liberación: visualizá energías oscuras yéndose.",
+        "Pasá especialmente por: coronilla, nuca, pecho, manos, pies.",
+        "Cuando termines, agradecé al palo santo y apagalo.",
+        "Dejá que la vela se consuma sola (si no puede ser, apagala con los dedos, no la soples).",
+        "Tirá el agua con sal al inodoro o a la tierra."
+      ],
+      "warnings": [
+        "Hacelo con las ventanas abiertas para que las energías salgan.",
+        "No inhalés el humo directamente (es molesto para los pulmones).",
+        "Si tenés asma o problemas respiratorios, usá esencias en spray en lugar de humo.",
+        "La limpieza también limpia emociones: pueden salir lágrimas, está bien."
+      ],
+      "best_time": "Luna Menguante (ideal) o cualquier día de la semana al amanecer o atardecer."
+    },
+    {
+      "id": "prosperidad-vela-dorada",
+      "name": "Vela Dorada de Prosperidad",
+      "emoji": "💰",
+      "category": "Prosperidad",
+      "category_emoji": "💎",
+      "summary": "Para atraer abundancia material, oportunidades laborales y dinero.",
+      "materials": [
+        "Vela dorada o amarilla (o blanca pintada con dorado)",
+        "Aceite esencial de canela o patchouli",
+        "Billete (de cualquier valor) o moneda",
+        "Vela verde pequeña (complementaria)",
+        "Papel y lápiz"
+      ],
+      "steps": [
+        "Escribí en el papel tu meta de prosperidad (ej: ' consigo un trabajo que me paga $X').",
+        "Untá la vela dorada con el aceite esencial, desde el medio hacia arriba (atracción) y desde el medio hacia abajo (manifestación).",
+        "Colocá la vela dorada en un plato, sobre el papel con tu meta.",
+        "Poné el billete o moneda debajo de la vela.",
+        "Encendé la vela verde pequeña al lado (refuerzo).",
+        "Encendé la vela dorada.",
+        "Visualizá la abundancia llegando a tu vida: sentite recibiendo dinero.",
+        "Repetí tres veces: 'La prosperidad fluye hacia mí con facilidad y alegría.'",
+        "Dejá que las velas se consuman completamente.",
+        "Guardá el billete o moneda en tu billetera como amuleto."
+      ],
+      "warnings": [
+        "Sé ESPECÍFICO en tu meta: 'más dinero' es muy vago.",
+        "No pidas dinero a expensas de otros.",
+        "La prosperidad viene con trabajo: el ritual abre caminos, no hace milagros.",
+        "Si la vela se apaga sola dos veces, no es buen momento. Esperá una semana."
+      ],
+      "best_time": "Jueves (día de Júpiter), Luna Creciente, preferentemente al mediodía."
+    },
+    {
+      "id": "proteccion-cristales",
+      "name": "Protección con Cristales",
+      "emoji": "💎",
+      "category": "Protección",
+      "category_emoji": "🛡️",
+      "summary": "Para crear un escudo energético personal y protegerse de energías negativas.",
+      "materials": [
+        "Cuarzo transparente (limpieza)",
+        "Amatista (protección espiritual)",
+        "Piedra negra (turmalina negra, obsidiana o onyx)",
+        "Sal gruesa",
+        "Bolsa de tela negra o púrpura"
+      ],
+      "steps": [
+        "Limpiá los cristales dejándolos en sal gruesa 24 horas.",
+        "Sacá los cristales de la sal y enjuagalos con agua fría.",
+        "Sostené cada cristal entre tus manos y programalo:",
+        "Cuarzo: 'Te programo para limpiar mi energía diariamente.'",
+        "Amatista: 'Te programo para proteger mi campo espiritual.'",
+        "Piedra negra: 'Te programo para absorber y transmutar energías negativas.'",
+        "Colocá los tres cristales en la bolsa de tela.",
+        "Llevá la bolsa contigo (en el bolsillo, bolso o bajo la almohada).",
+        "Cada semana, limpiá los cristales con sal o luna llena."
+      ],
+      "warnings": [
+        "Los cristales absorben energías: limpiálos regularmente.",
+        "No prestes tus cristales de protección a otros.",
+        "Si un cristal se rompe, agradecé su servicio y enterralo.",
+        "La protección no es a prueba de balas: complementá con cuidado personal."
+      ],
+      "best_time": "Sábado (día de Saturno), Luna Llena, preferentemente de noche."
+    },
+    {
+      "id": "vota-peticion",
+      "name": "Vela de Petición",
+      "emoji": "🕯️",
+      "category": "Velas",
+      "category_emoji": "🔥",
+      "summary": "Ritual versátil para pedir algo específico al universo.",
+      "materials": [
+        "Vela del color apropiado según el pedido",
+        "Aceite esencial acorde (opcional)",
+        "Papel pergamino o blanco",
+        "Lápiz rojo (para amor), verde (prosperidad), negro (corte), blanco (general)",
+        "Plato o candelabro"
+      ],
+      "steps": [
+        "Elegí el color de vela según tu pedido (ver tabla de colores abajo).",
+        "Escribí tu petición en el papel, en presente (ej: 'tengo un trabajo estable').",
+        "Doblá el papel y colocalo bajo el plato.",
+        "Untá la vela con el aceite desde el medio hacia arriba (atracción).",
+        "Colocá la vela sobre el plato.",
+        "Encendé la vela con fósforo de madera (no encendedor).",
+        "Visualizá tu deseo ya cumplido mientras la vela arde.",
+        "Si podés, dejá que se consuma completa. Si no, apagala con los dedos o un apagavelas (no la soples).",
+        "Cuando se consumió, enterrá los restos o tiralos a la basura con agradecimiento."
+      ],
+      "warnings": [
+        "Tabla de colores: blanco=paz, rojo=pasión, rosa=amor suave, verde=prosperidad, dorado=éxito, morado=poder espiritual, negro=corte/protección, marrón=estabilidad.",
+        "NUNCA pidas daño para otra persona.",
+        "Sé específico: 'quiero felicidad' es muy vago. 'Quiero sentir paz en mi casa' es mejor.",
+        "Si la vela se apaga sola dos veces, no es buen momento para ese pedido."
+      ],
+      "best_time": "Según el color: rojo=viernes, verde=jueves, blanco=cualquier día, morado=jueves."
+    },
+    {
+      "id": "luna-llena-carga",
+      "name": "Carga Lunar",
+      "emoji": "🌕",
+      "category": "Lunas",
+      "category_emoji": "🌙",
+      "summary": "Para cargar tus herramientas mágicas (mazo, cristales, amuletos) con la energía de Luna Llena.",
+      "materials": [
+        "Tus herramientas a cargar (mazo de tarot, cristales, amuletos)",
+        "Bowl con agua (si podés, agua de lluvia o agua lunar previamente cargada)",
+        "Vela blanca",
+        "Bowl con sal"
+      ],
+      "steps": [
+        "Esperá la noche de Luna Llena (o la noche antes/después).",
+        "Colocá tus herramientas en un lugar donde reciban la luz lunar directa (ventana, balcón, jardín).",
+        "Poné el bowl con agua al lado (el agua también se carga).",
+        "Encendé la vela blanca como ofrenda.",
+        "Decí en voz alta: 'Pido a la Luna que cargue estas herramientas con su energía. Que sean receptivas, claras y poderosas.'",
+        "Dejá las herramientas toda la noche bajo la luna.",
+        "A la mañana siguiente, recogelas antes de que les dé el sol.",
+        "El agua cargada podés usarla para limpiar herramientas o para rituales posteriores.",
+        "Agradecé a la Luna."
+      ],
+      "warnings": [
+        "Algunos cristales NO se cargan al sol ni a la luna (ej: amatista, citrino). Investigá.",
+        "El mazo de tarot se carga muy bien con la luna llena.",
+        "Si está nublado, igual funciona (la energía lunar llega igual).",
+        "No cargues herramientas de otras personas sin permiso."
+      ],
+      "best_time": "Noche de Luna Llena, específicamente."
+    },
+    {
+      "id": "hierbas-bano",
+      "name": "Baño de Hierbas",
+      "emoji": "🌿",
+      "category": "Hierbas",
+      "category_emoji": "🍃",
+      "summary": "Baño de descarga o de atracción con hierbas según el propósito.",
+      "materials": [
+        "Hierbas según el propósito (ver lista abajo)",
+        "Olla grande con agua",
+        "Colador",
+        "Vela (opcional)"
+      ],
+      "steps": [
+        "Hierbí las hierbas en la olla con agua durante 10-15 minutos.",
+        "Apagá el fuego y dejá reposar 5 minutos.",
+        "Colá el líquido en un balde o bowl grande.",
+        "Tomá tu baño normal (ducha o bañera).",
+        "Después del baño normal, vertí el líquido de las hierbas sobre tu cuerpo, de la cabeza a los pies.",
+        "Mientras lo hacés, visualizá el propósito del baño.",
+        "Dejá secar al aire si podés (no toalles inmediatamente).",
+        "Si es baño de DESCARGA, hacelo de noche. Si es de ATRACCIÓN, hacelo de día."
+      ],
+      "warnings": [
+        "Hierbas por propósito: LIMPIEZA: ruda, romero, salvia. AMOR: rosas, canela, manzanilla. PROSPERIDAD: canela, perejil, albahaca. PROTECCIÓN: ruda, romero, sal.",
+        "NO bebas el líquido del baño.",
+        "Si tenés alergias, probá primero con poca cantidad.",
+        "No uses hierbas que no conocés. Algunas son tóxicas.",
+        "El baño de descarga se hace una vez por semana. El de atracción una vez por mes."
+      ],
+      "best_time": "Descarga: martes o sábado, Luna Menguante. Atracción: viernes, Luna Creciente."
+    },
+    {
+      "id": "domino-personal",
+      "name": "Fortalecimiento de Voluntad",
+      "emoji": "⚡",
+      "category": "Dominó",
+      "category_emoji": "🔥",
+      "summary": "Para fortalecer tu voluntad y dominio personal. No para dominar a otros.",
+      "materials": [
+        "Vela roja o naranja",
+        "Piedra o cristal de citrino o ojo de tigre",
+        "Aceite esencial de romero o jengibre",
+        "Papel y bolígrafo"
+      ],
+      "steps": [
+        "Escribí en el papel la situación donde querés fortalecer tu voluntad (ej: 'dejo de procrastinar', 'me animo a decir lo que pienso').",
+        "Untá la vela con el aceite desde el medio hacia arriba.",
+        "Colocá la vela sobre el papel.",
+        "Poné el citrino u ojo de tigre al lado de la vela.",
+        "Encendé la vela.",
+        "Visualizate actuando con determinación y poder personal.",
+        "Repetí: 'Mi voluntad es fuerte. Tengo el poder de crear mi realidad.'",
+        "Dejá que la vela se consuma.",
+        "Llevá el cristal contigo como recordatorio."
+      ],
+      "warnings": [
+        "Este ritual es para DOMINARTE A VOS MISMO, no para dominar a otros.",
+        "La voluntad se fortalece con ACCIÓN, no solo con rituales.",
+        "Si usás este poder para manipular a otros, volverá a ti multiplicado.",
+        "El verdadero dominio empieza por uno mismo."
+      ],
+      "best_time": "Martes (día de Marte), Luna Creciente, preferentemente al mediodía."
+    },
+    {
+      "id": "amarra-amor-propio",
+      "name": "Amarre de Amor Propio",
+      "emoji": "💖",
+      "category": "Amarre",
+      "category_emoji": "🌹",
+      "summary": "Ritual de 'amarre' pero para con vos mismo: fortalecer el amor propio y la autoestima.",
+      "materials": [
+        "Vela rosa o blanca",
+        "Espejo pequeño",
+        "Aceite esencial de rosa o lavanda",
+        "Cinta rosa",
+        "Fotografía tuya reciente"
+      ],
+      "steps": [
+        "Colocá el espejo frente a vos, con tu foto al lado.",
+        "Encendé la vela rosa.",
+        "Untá la vela con el aceite mientras decís tu nombre en voz alta.",
+        "Mirate al espejo durante 5 minutos, sin criticarte.",
+        "Decí en voz alta 10 cosas que te gustan de vos (físicas o no).",
+        "Atá la cinta rosa alrededor de la vela (no apagues la llama).",
+        "Repetí: 'Me amo profundamente. Soy digno de amor. Mi corazón es sagrado.'",
+        "Dejá que la vela se consuma.",
+        "Llevá la cinta contigo como amuleto de amor propio."
+      ],
+      "warnings": [
+        "Este es un 'amarre' ético: te amarra a tu propio amor, no a otra persona.",
+        "Si querés amor externo, primero tenés que tener amor interno.",
+        "Si el amor propio es muy bajo, considerá terapia profesional.",
+        "No uses amuletos de amor propio para reemplazar trabajo interno real."
+      ],
+      "best_time": "Viernes (día de Venus), Luna Creciente, preferentemente al amanecer."
+    }
+  ],
+  "categories": [
+    "Endulzamiento",
+    "Amarre",
+    "Limpieza",
+    "Prosperidad",
+    "Protección",
+    "Velas",
+    "Lunas",
+    "Hierbas",
+    "Dominó"
+  ]
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#3d2960"/>
+      <stop offset="1" stop-color="#1a0a2e"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4e4a0"/>
+      <stop offset="1" stop-color="#d4af37"/>
+    </linearGradient>
+    <linearGradient id="mystic" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c084fc"/>
+      <stop offset="1" stop-color="#6b46c1"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <!-- Círculo místico decorativo -->
+  <circle cx="128" cy="128" r="100" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.4"/>
+  <circle cx="128" cy="128" r="85" fill="none" stroke="url(#gold)" stroke-width="1.5" opacity="0.6"/>
+  <!-- Estrellas pequeñas alrededor -->
+  <g fill="#f4e4a0" opacity="0.8">
+    <circle cx="60" cy="60" r="1.5"/>
+    <circle cx="196" cy="60" r="1.5"/>
+    <circle cx="60" cy="196" r="1.5"/>
+    <circle cx="196" cy="196" r="1.5"/>
+    <circle cx="128" cy="40" r="2"/>
+    <circle cx="128" cy="216" r="2"/>
+    <circle cx="40" cy="128" r="2"/>
+    <circle cx="216" cy="128" r="2"/>
+  </g>
+  <!-- Luna creciente -->
+  <path d="M 95 100 A 35 35 0 1 0 130 135 A 28 28 0 1 1 95 100 Z" fill="url(#mystic)"/>
+  <!-- Estrella central -->
+  <path d="M 128 100 L 134 120 L 156 120 L 138 134 L 145 154 L 128 142 L 111 154 L 118 134 L 100 120 L 122 120 Z" fill="url(#gold)"/>
+  <!-- Ojo / símbolo -->
+  <ellipse cx="128" cy="175" rx="22" ry="12" fill="none" stroke="url(#gold)" stroke-width="2"/>
+  <circle cx="128" cy="175" r="5" fill="url(#gold)"/>
+</svg>

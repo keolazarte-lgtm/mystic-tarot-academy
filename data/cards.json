@@ -1,0 +1,116 @@
+{
+  "major_arcana": [
+    { "id": "0", "name": "El Loco", "emoji": "🃏", "meaning": "Nuevos comienzos, aventura, espontaneidad, fe en el universo. El alma libre que inicia el viaje sin miedo.", "reversed": "Imprudencia, riesgo innecesario, tomar decisiones sin pensar.", "element": "Aire", "planet": "Urano", "keywords": ["Libertad", "Inicio", "Inocencia", "Aventura"] },
+    { "id": "1", "name": "El Mago", "emoji": "✨", "meaning": "Poder personal, manifestación, habilidad, concentración. Tenés todos los recursos para crear tu realidad.", "reversed": "Manipulación, falta de confianza, talento desperdiciado.", "element": "Aire", "planet": "Mercurio", "keywords": ["Voluntad", "Manifestación", "Habilidad", "Poder"] },
+    { "id": "2", "name": "La Sacerdotisa", "emoji": "🌙", "meaning": "Intuición, misterio, sabiduría interior, el subconsciente. Guardián del velo entre lo conocido y lo oculto.", "reversed": "Secretos, desconexión con la intuición, represión.", "element": "Agua", "planet": "Luna", "keywords": ["Intuición", "Misterio", "Sabiduría", "Subconsciente"] },
+    { "id": "3", "name": "La Emperatriz", "emoji": "🌹", "meaning": "Fertilidad, abundancia, naturaleza, maternidad, creatividad desbordante. La madre cósmica que nutre.", "reversed": "Dependencia, sobreprotección, bloqueo creativo.", "element": "Tierra", "planet": "Venus", "keywords": ["Abundancia", "Fertilidad", "Creatividad", "Naturaleza"] },
+    { "id": "4", "name": "El Emperador", "emoji": "👑", "meaning": "Autoridad, estructura, estabilidad, liderazgo, padre. El poder masculino consciente que ordena y construye.", "reversed": "Abuso de poder, rigidez, dominación.", "element": "Fuego", "planet": "Aries", "keywords": ["Estructura", "Autoridad", "Liderazgo", "Estabilidad"] },
+    { "id": "5", "name": "El Hierofante", "emoji": "📿", "meaning": "Tradición, sabiduría espiritual, enseñanza, instituciones, creencias. El maestro que transmite conocimiento sagrado.", "reversed": "Rebelión, desafío a la tradición, buscar caminos propios.", "element": "Tierra", "planet": "Tauro", "keywords": ["Tradición", "Enseñanza", "Espiritualidad", "Sabiduría"] },
+    { "id": "6", "name": "Los Enamorados", "emoji": "💕", "meaning": "Amor, unión, elecciones importantes, armonía. La elección consciente del corazón entre dos caminos.", "reversed": "Desequilibrio, conflicto en relaciones, malas decisiones.", "element": "Aire", "planet": "Géminis", "keywords": ["Amor", "Unión", "Elección", "Armonía"] },
+    { "id": "7", "name": "El Carro", "emoji": "🏛️", "meaning": "Victoria, determinación, voluntad, triunfo sobre obstáculos. Avance imparable por fuerza de voluntad consciente.", "reversed": "Falta de dirección, derrota, agresividad.", "element": "Agua", "planet": "Cáncer", "keywords": ["Victoria", "Determinación", "Voluntad", "Triunfo"] },
+    { "id": "8", "name": "La Fuerza", "emoji": "🦁", "meaning": "Coraje, poder interior, compasión, dominio de los instintos. No es fuerza bruta sino dominio amoroso.", "reversed": "Dudas, debilidad, falta de autocontrol.", "element": "Fuego", "planet": "Leo", "keywords": ["Dominio", "Coraje", "Compasión", "Poder interior"] },
+    { "id": "9", "name": "El Ermitaño", "emoji": "🕯️", "meaning": "Introspección, soledad sabia, búsqueda interior, guía espiritual. El maestro que se retira para encontrar la verdad.", "reversed": "Aislamiento, soledad no productiva, rechazo de guía.", "element": "Tierra", "planet": "Virgo", "keywords": ["Introspección", "Soledad sabia", "Búsqueda", "Guía"] },
+    { "id": "10", "name": "La Rueda", "emoji": "☸️", "meaning": "Ciclos, destino, cambios, suerte, karma. Lo que sube baja, lo que baja sube. Todo cambia constantemente.", "reversed": "Mala suerte, resistencia al cambio, sentirse víctima.", "element": "Fuego", "planet": "Júpiter", "keywords": ["Ciclos", "Destino", "Cambios", "Karma"] },
+    { "id": "11", "name": "La Justicia", "emoji": "⚖️", "meaning": "Equilibrio, verdad, causa y efecto, ley del karma, decisiones justas. Cada acción tiene su consecuencia.", "reversed": "Injusticia, deshonestidad, evitar responsabilidad.", "element": "Aire", "planet": "Libra", "keywords": ["Equilibrio", "Verdad", "Karma", "Justicia"] },
+    { "id": "12", "name": "El Colgado", "emoji": "🙃", "meaning": "Sacrificio, nueva perspectiva, pausa, rendición. Ver el mundo al revés para entenderlo desde otro ángulo.", "reversed": "Stagnación, resistencia, indecisión prolongada.", "element": "Agua", "planet": "Neptuno", "keywords": ["Sacrificio", "Perspectiva", "Pausa", "Rendición"] },
+    { "id": "13", "name": "La Muerte", "emoji": "🦋", "meaning": "Transformación profunda, fin de ciclos, renacimiento, liberación. NO es muerte física, es metamorfosis del alma.", "reversed": "Resistencia al cambio, estancamiento, miedo a soltar.", "element": "Agua", "planet": "Escorpio", "keywords": ["Transformación", "Renacimiento", "Fin de ciclo", "Liberación"] },
+    { "id": "14", "name": "La Templanza", "emoji": "🏺", "meaning": "Equilibrio, paciencia, moderación, alquimia, armonía divina. La mezcla perfecta de opuestos en armonía.", "reversed": "Desequilibrio, exceso, falta de armonía.", "element": "Fuego", "planet": "Sagitario", "keywords": ["Integración", "Equilibrio", "Paciencia", "Alquimia"] },
+    { "id": "15", "name": "El Diablo", "emoji": "🔥", "meaning": "Tentación, ataduras, materialismo, sombra, pasiones intensas. Lo que nos encadena por deseo o miedo.", "reversed": "Liberación de ataduras, enfrentar la sombra, recuperación.", "element": "Tierra", "planet": "Capricornio", "keywords": ["Ataduras", "Tentación", "Sombra", "Materialismo"] },
+    { "id": "16", "name": "La Torre", "emoji": "⚡", "meaning": "Destrucción repentina, revelación, liberación, cambio drástico. Lo falso cae para dar lugar a lo verdadero.", "reversed": "Evitar el cambio, posponer la crisis, miedo a la verdad.", "element": "Fuego", "planet": "Marte", "keywords": ["Liberación", "Cambio drástico", "Revelación", "Destrucción"] },
+    { "id": "17", "name": "La Estrella", "emoji": "⭐", "meaning": "Esperanza, inspiración, serenidad, renovación espiritual, fe. La calma después de la tormenta.", "reversed": "Desesperanza, pesimismo, desconexión espiritual.", "element": "Aire", "planet": "Acuario", "keywords": ["Esperanza", "Inspiración", "Renovación", "Fe"] },
+    { "id": "18", "name": "La Luna", "emoji": "🌕", "meaning": "Ilusión, intuición profunda, misterio, sueños, el inconsciente. Lo que se ve no siempre es lo que parece.", "reversed": "Confusión se disipa, verdad revelada, claridad.", "element": "Agua", "planet": "Piscis", "keywords": ["Misterio", "Ilusión", "Intuición", "Sueños"] },
+    { "id": "19", "name": "El Sol", "emoji": "☀️", "meaning": "Éxito, alegría, vitalidad, claridad, felicidad plena, logros. La carta más positiva del mazo. Rotundo SÍ.", "reversed": "Éxito temporal, falta de entusiasmo, ego inflado.", "element": "Fuego", "planet": "Sol", "keywords": ["Éxito", "Alegría", "Vitalidad", "Claridad"] },
+    { "id": "20", "name": "El Juicio", "emoji": "📯", "meaning": "Renacimiento, llamado interior, absolución, despertar, evaluación final. La trompeta que despierta al alma.", "reversed": "Autoexceso de crítica, ignorar el llamado, culpa.", "element": "Fuego", "planet": "Plutón", "keywords": ["Despertar", "Renacimiento", "Llamado", "Absolución"] },
+    { "id": "21", "name": "El Mundo", "emoji": "🌍", "meaning": "Completitud, logro, integración, viaje cumplido, totalidad. El alma que recuerda quién es realmente.", "reversed": "Incompletitud, falta de cierre, atascamiento.", "element": "Tierra", "planet": "Saturno", "keywords": ["Totalidad", "Completitud", "Integración", "Logro"] }
+  ],
+  "minor_arcana": {
+    "cups": {
+      "name": "Copas",
+      "element": "Agua",
+      "theme": "Emociones, amor, relaciones, intuición, sueños",
+      "emoji": "🏆",
+      "cards": [
+        { "id": "cups-ace", "name": "As de Copas", "number": "As", "meaning": "Nuevo amor, apertura del corazón, emociones que florecen.", "reversed": "Emociones bloqueadas, amor no correspondido.", "keywords": ["Nuevo amor", "Apertura", "Bendición emocional"] },
+        { "id": "cups-2", "name": "2 de Copas", "number": "2", "meaning": "Unión, conexión, amor correspondido, sociedad.", "reversed": "Ruptura, desacuerdo, separación.", "keywords": ["Unión", "Conexión", "Amor"] },
+        { "id": "cups-3", "name": "3 de Copas", "number": "3", "meaning": "Celebración, amistad, comunidad, alegría compartida.", "reversed": "Exceso, chismes, aislamiento social.", "keywords": ["Celebración", "Amistad", "Comunidad"] },
+        { "id": "cups-4", "name": "4 de Copas", "number": "4", "meaning": "Apatía, aburrimiento, desapercibir oportunidades.", "reversed": "Recuperar interés, nuevas oportunidades.", "keywords": ["Apatía", "Reflexión", "Oportunidad ignorada"] },
+        { "id": "cups-5", "name": "5 de Copas", "number": "5", "meaning": "Pérdida, duelo, tristeza, pero hay esperanza restante.", "reversed": "Aceptar la pérdida, recuperarse, perdonar.", "keywords": ["Pérdida", "Duelo", "Esperanza"] },
+        { "id": "cups-6", "name": "6 de Copas", "number": "6", "meaning": "Nostalgia, recuerdos del pasado, infancia, inocencia.", "reversed": "Vivir en el pasado, dificultad para avanzar.", "keywords": ["Nostalgia", "Recuerdos", "Inocencia"] },
+        { "id": "cups-7", "name": "7 de Copas", "number": "7", "meaning": "Ilusiones, muchas opciones, confusión, fantasía.", "reversed": "Claridad, decisión tomada, ver la realidad.", "keywords": ["Ilusión", "Opciones", "Confusión"] },
+        { "id": "cups-8", "name": "8 de Copas", "number": "8", "meaning": "Dejar atrás lo conocido, buscar algo más, alejarse.", "reversed": "Miedo a soltar, volver a lo familiar, estancamiento.", "keywords": ["Abandono", "Búsqueda", "Cambio"] },
+        { "id": "cups-9", "name": "9 de Copas", "number": "9", "meaning": "Deseo cumplido, satisfacción, bienestar emocional.", "reversed": "Insatisfacción, exceso, egoísmo.", "keywords": ["Satisfacción", "Deseo cumplido", "Bienestar"] },
+        { "id": "cups-10", "name": "10 de Copas", "number": "10", "meaning": "Felicidad familiar plena, armonía, alegría duradera.", "reversed": "Conflictos familiares, desconexión emocional.", "keywords": ["Felicidad", "Familia", "Armonía"] },
+        { "id": "cups-page", "name": "Sota de Copas", "number": "Sota", "meaning": "Mensaje emocional, intuición joven, nuevo sentimiento.", "reversed": "Inmadurez emocional, fantasía irreal.", "keywords": ["Mensaje", "Intuición", "Novato"] },
+        { "id": "cups-knight", "name": "Caballero de Copas", "number": "Caballero", "meaning": "Romántico, idealista, sigue su corazón, caballero andante.", "reversed": "Celos, manipulación emocional, engaño.", "keywords": ["Romance", "Idealismo", "Búsqueda"] },
+        { "id": "cups-queen", "name": "Reina de Copas", "number": "Reina", "meaning": "Compasión, intuición, sabiduría emocional, madre afectuosa.", "reversed": "Sensibilidad extrema, inestabilidad emocional.", "keywords": ["Compasión", "Intuición", "Madurez"] },
+        { "id": "cups-king", "name": "Rey de Copas", "number": "Rey", "meaning": "Maestría emocional, equilibrio, sabiduría, líder compasivo.", "reversed": "Represión emocional, manipulación, frialdad.", "keywords": ["Maestría", "Equilibrio", "Sabiduría"] }
+      ]
+    },
+    "swords": {
+      "name": "Espadas",
+      "element": "Aire",
+      "theme": "Pensamiento, conflicto, verdad, comunicación, decisiones",
+      "emoji": "⚔️",
+      "cards": [
+        { "id": "swords-ace", "name": "As de Espadas", "number": "As", "meaning": "Claridad mental, verdad, nueva idea, decisión nítida.", "reversed": "Confusión, mentira, ideas nubladas.", "keywords": ["Claridad", "Verdad", "Decisión"] },
+        { "id": "swords-2", "name": "2 de Espadas", "number": "2", "meaning": "Encrucijada, indecisión, evitar conflicto, equilibrio frágil.", "reversed": "Decisión tomada,信息 revelada, alivio.", "keywords": ["Indecisión", "Encrucijada", "Equilibrio"] },
+        { "id": "swords-3", "name": "3 de Espadas", "number": "3", "meaning": "Dolor emocional, traición, corazón roto, tristeza profunda.", "reversed": "Sanación, perdonar, superar el dolor.", "keywords": ["Dolor", "Traición", "Corazón roto"] },
+        { "id": "swords-4", "name": "4 de Espadas", "number": "4", "meaning": "Descanso, recuperación, meditación, pausa necesaria.", "reversed": "Inquietud, agotamiento, volver a la actividad.", "keywords": ["Descanso", "Recuperación", "Pausa"] },
+        { "id": "swords-5", "name": "5 de Espadas", "number": "5", "meaning": "Conflicto, derrota, comportamiento cínico, ganar a toda costa.", "reversed": "Reconciliación, perdonar, soltar el conflicto.", "keywords": ["Conflicto", "Derrota", "Cinismo"] },
+        { "id": "swords-6", "name": "6 de Espadas", "number": "6", "meaning": "Transición, dejar atrás lo difícil, viaje hacia calma.", "reversed": "Resistencia al cambio, problemas no resueltos.", "keywords": ["Transición", "Cambio", "Calma"] },
+        { "id": "swords-7", "name": "7 de Espadas", "number": "7", "meaning": "Engaño, estrategia, actuar en secreto, trampa.", "reversed": "Confesión, honestidad, volver al camino recto.", "keywords": ["Engaño", "Estrategia", "Secreto"] },
+        { "id": "swords-8", "name": "8 de Espadas", "number": "8", "meaning": "Sentirse atrapado, limitación autoimpuesta, parálisis mental.", "reversed": "Liberación, ver las opciones, salir de la trampa.", "keywords": ["Trampa", "Limitación", "Parálisis"] },
+        { "id": "swords-9", "name": "9 de Espadas", "number": "9", "meaning": "Ansiedad, pesadillas, preocupación, insomnio.", "reversed": "Superar la ansiedad, despertar, recuperación.", "keywords": ["Ansiedad", "Preocupación", "Insomnio"] },
+        { "id": "swords-10", "name": "10 de Espadas", "number": "10", "meaning": "Final doloroso, rock bottom, pero también liberación y nuevo comienzo.", "reversed": "Recuperación, sobrevivir lo peor, renacer.", "keywords": ["Final", "Dolor", "Liberación"] },
+        { "id": "swords-page", "name": "Sota de Espadas", "number": "Sota", "meaning": "Curiosidad mental, nueva idea, vigilar, aprender.", "reversed": "Chismes, pensamientos intrusivos, comunicación rota.", "keywords": ["Curiosidad", "Vigilancia", "Aprendizaje"] },
+        { "id": "swords-knight", "name": "Caballero de Espadas", "number": "Caballero", "meaning": "Acción rápida, decisión impulsiva, héroe impulsivo, ambición.", "reversed": "Impulsividad peligrosa, agresividad, imprudencia.", "keywords": ["Acción", "Impulso", "Ambición"] },
+        { "id": "swords-queen", "name": "Reina de Espadas", "number": "Reina", "meaning": "Inteligencia afilada, independencia, verdad directa, límites claros.", "reversed": "Frialdad, crueldad, amargura, soledad.", "keywords": ["Inteligencia", "Independencia", "Verdad"] },
+        { "id": "swords-king", "name": "Rey de Espadas", "number": "Rey", "meaning": "Autoridad intelectual, verdad, juicio justo, líder racional.", "reversed": "Tiranía, manipulación, juicio severo.", "keywords": ["Autoridad", "Juicio", "Verdad"] }
+      ]
+    },
+    "wands": {
+      "name": "Bastos",
+      "element": "Fuego",
+      "theme": "Pasión, acción, creatividad, voluntad, energía vital",
+      "emoji": "🔥",
+      "cards": [
+        { "id": "wands-ace", "name": "As de Bastos", "number": "As", "meaning": "Nueva pasión, inspiración, chispa creativa, energía que inicia.", "reversed": "Retraso, falta de motivación, energía estancada.", "keywords": ["Inspiración", "Pasión", "Chispa"] },
+        { "id": "wands-2", "name": "2 de Bastos", "number": "2", "meaning": "Planificación, decisiones futuras, mirar el horizonte, elección.", "reversed": "Miedo a lo desconocido, falta de plan, indecisión.", "keywords": ["Planificación", "Decisión", "Visión"] },
+        { "id": "wands-3", "name": "3 de Bastos", "number": "3", "meaning": "Expansión, planes en marcha, oportunidades, mirar adelante.", "reversed": "Retraso, obstáculos, falta de progreso.", "keywords": ["Expansión", "Progreso", "Oportunidades"] },
+        { "id": "wands-4", "name": "4 de Bastos", "number": "4", "meaning": "Celebración, hogar, estabilidad, momento de alegría compartida.", "reversed": "Inestabilidad, falta de celebración, transición.", "keywords": ["Celebración", "Hogar", "Estabilidad"] },
+        { "id": "wands-5", "name": "5 de Bastos", "number": "5", "meaning": "Competencia, conflicto, lucha amistosa, ideas en pugna.", "reversed": "Resolver conflicto, cooperación, evitar tensión.", "keywords": ["Competencia", "Conflicto", "Lucha"] },
+        { "id": "wands-6", "name": "6 de Bastos", "number": "6", "meaning": "Victoria, reconocimiento público, éxito, triunfo aplaudido.", "reversed": "Derrota, falta de reconocimiento, ego herido.", "keywords": ["Victoria", "Reconocimiento", "Éxito"] },
+        { "id": "wands-7", "name": "7 de Bastos", "number": "7", "meaning": "Defender tu posición, ventaja, perseverancia, sostenerse.", "reversed": "Sobrepasado, ceder, perder ventaja.", "keywords": ["Defensa", "Perseverancia", "Ventaja"] },
+        { "id": "wands-8", "name": "8 de Bastos", "number": "8", "meaning": "Movimiento rápido, noticias, velocidad, comunicación acelerada.", "reversed": "Retrasos, frustración, lentitud.", "keywords": ["Velocidad", "Noticias", "Movimiento"] },
+        { "id": "wands-9", "name": "9 de Bastos", "number": "9", "meaning": "Resiliencia, persistencia, último esfuerzo, sostenerse tras batalla.", "reversed": "Agotamiento, paranoia, dar pelea perdida.", "keywords": ["Resiliencia", "Persistencia", "Defensa"] },
+        { "id": "wands-10", "name": "10 de Bastos", "number": "10", "meaning": "Carga pesada, exceso de responsabilidad, estrés, finales difíciles.", "reversed": "Soltar carga, delegar, alivio.", "keywords": ["Carga", "Responsabilidad", "Estrés"] },
+        { "id": "wands-page", "name": "Sota de Bastos", "number": "Sota", "meaning": "Entusiasmo joven, exploración, mensaje motivador, descubrir.", "reversed": "Impaciencia, falta de dirección, energía dispersa.", "keywords": ["Entusiasmo", "Exploración", "Descubrimiento"] },
+        { "id": "wands-knight", "name": "Caballero de Bastos", "number": "Caballero", "meaning": "Aventura, energía, impulso, héroe apasionado, riesgo.", "reversed": "Impulsividad, frustración, energía mal canalizada.", "keywords": ["Aventura", "Impulso", "Pasión"] },
+        { "id": "wands-queen", "name": "Reina de Bastos", "number": "Reina", "meaning": "Confianza, carisma, liderazgo magnético, mujer apasionada y segura.", "reversed": "Inseguridad, egoísmo, celos, manipulación.", "keywords": ["Confianza", "Carisma", "Liderazgo"] },
+        { "id": "wands-king", "name": "Rey de Bastos", "number": "Rey", "meaning": "Liderazgo carismático, visión, autoridad natural, líder inspirador.", "reversed": "Impulsividad, control, liderazgo tóxico.", "keywords": ["Liderazgo", "Visión", "Autoridad"] }
+      ]
+    },
+    "pentacles": {
+      "name": "Pentáculos",
+      "element": "Tierra",
+      "theme": "Material, trabajo, dinero, cuerpo, hogar, salud",
+      "emoji": "⭕",
+      "cards": [
+        { "id": "pentacles-ace", "name": "As de Pentáculos", "number": "As", "meaning": "Nueva oportunidad material, prosperidad, semilla de riqueza.", "reversed": "Oportunidad perdida, escasez, mala inversión.", "keywords": ["Oportunidad", "Prosperidad", "Inicio material"] },
+        { "id": "pentacles-2", "name": "2 de Pentáculos", "number": "2", "meaning": "Equilibrio de recursos, malabares, adaptabilidad, priorizar.", "reversed": "Desequilibrio, desorganización, demasiadas cosas.", "keywords": ["Equilibrio", "Adaptabilidad", "Malabares"] },
+        { "id": "pentacles-3", "name": "3 de Pentáculos", "number": "3", "meaning": "Trabajo en equipo, colaboración, maestría, proyecto compartido.", "reversed": "Falta de coordinación, conflictos de equipo, mediocridad.", "keywords": ["Colaboración", "Maestría", "Equipo"] },
+        { "id": "pentacles-4", "name": "4 de Pentáculos", "number": "4", "meaning": "Apego al dinero, seguridad, tacañería, control material.", "reversed": "Soltar, generosidad, libertad material.", "keywords": ["Apego", "Seguridad", "Control"] },
+        { "id": "pentacles-5", "name": "5 de Pentáculos", "number": "5", "meaning": "Dificultad económica, exclusión, sentirse fuera en el frío.", "reversed": "Recuperación material, ayuda recibida, mejoría.", "keywords": ["Escasez", "Exclusión", "Dificultad"] },
+        { "id": "pentacles-6", "name": "6 de Pentáculos", "number": "6", "meaning": "Generosidad, dar y recibir, caridad, equilibrio material.", "reversed": "Deudas, desequilibrio en dar/recibir, dependencia.", "keywords": ["Generosidad", "Equilibrio", "Caridad"] },
+        { "id": "pentacles-7", "name": "7 de Pentáculos", "number": "7", "meaning": "Paciencia, evaluación, esperar la cosecha, inversión a largo plazo.", "reversed": "Impaciencia, falta de resultados, inversión fallida.", "keywords": ["Paciencia", "Evaluación", "Cosecha"] },
+        { "id": "pentacles-8", "name": "8 de Pentáculos", "number": "8", "meaning": "Maestría, dedicación al trabajo, perfeccionamiento, artesanía.", "reversed": "Aburrimiento, falta de dedicación, trabajo descuidado.", "keywords": ["Maestría", "Dedicación", "Artesanía"] },
+        { "id": "pentacles-9", "name": "9 de Pentáculos", "number": "9", "meaning": "Abundancia, autosuficiencia, lujo, independencia material.", "reversed": "Dependencia, inseguridad material, apego al lujo.", "keywords": ["Abundancia", "Independencia", "Lujo"] },
+        { "id": "pentacles-10", "name": "10 de Pentáculos", "number": "10", "meaning": "Riqueza familiar, legado, herencia, estabilidad duradera.", "reversed": "Conflictos familiares por dinero, pérdida de legado.", "keywords": ["Legado", "Familia", "Riqueza"] },
+        { "id": "pentacles-page", "name": "Sota de Pentáculos", "number": "Sota", "meaning": "Estudiante, aprendizaje práctico, nueva oportunidad de estudio.", "reversed": "Falta de progreso, pereza, falta de enfoque.", "keywords": ["Estudiante", "Aprendizaje", "Oportunidad"] },
+        { "id": "pentacles-knight", "name": "Caballero de Pentáculos", "number": "Caballero", "meaning": "Trabajo duro, constancia, avance lento pero seguro.", "reversed": "Estancamiento, pereza, falta de progreso.", "keywords": ["Constancia", "Trabajo", "Avance"] },
+        { "id": "pentacles-queen", "name": "Reina de Pentáculos", "number": "Reina", "meaning": "Nutrición material, abundancia, cuidar del cuerpo y el hogar.", "reversed": "Auto-descuido, desorden material, inseguridad.", "keywords": ["Nutrición", "Abundancia", "Cuidado"] },
+        { "id": "pentacles-king", "name": "Rey de Pentáculos", "number": "Rey", "meaning": "Éxito material, generosidad, maestría, estabilidad y riqueza.", "reversed": "Avaricia, materialismo, control, rigidez.", "keywords": ["Éxito", "Generosidad", "Maestría"] }
+      ]
+    }
+  }
+}
