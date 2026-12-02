@@ -1,0 +1,13 @@
+{
+  "name": "mystic-tarot-academy",
+  "version": "1.0.0",
+  "description": "Academia completa de tarot con cursos, videos, asistente IA Merlín, grimorio y biblioteca.",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "dependencies": {
+    "z-ai-web-dev-sdk": "^0.0.18"
+  }
+}

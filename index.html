@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#1a0a2e">
+<meta name="description" content="Mystic Tarot Academy - Academia completa de tarot con cursos, videos, asistente IA Merlín, grimorio y biblioteca.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Mystic Tarot">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<title>Mystic Tarot Academy 🔮</title>
+</head>
+<body>
+
+<canvas id="starfield"></canvas>
+<canvas id="particles"></canvas>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <header class="app-header">
+    <div class="circle-decoration c1"></div>
+    <div class="circle-decoration c2"></div>
+    <div class="circle-decoration c3"></div>
+    <h1>🔮 Mystic Tarot Academy</h1>
+    <p>Tu academia completa de tarot con IA</p>
+  </header>
+
+  <!-- NAV -->
+  <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+    <button data-view="home" class="active">🏠 Inicio</button>
+    <button data-view="courses">📚 Cursos</button>
+    <button data-view="tarot">🃏 Cartas</button>
+    <button data-view="spread">🎴 Tirada</button>
+    <button data-view="videos">▶️ Videos</button>
+    <button data-view="chat">🔮 Merlín</button>
+    <button data-view="grimoire">📜 Grimorio</button>
+    <button data-view="library">📖 Biblioteca</button>
+    <button data-view="progress">🏆 Progreso</button>
+  </nav>
+
+  <!-- ====== HOME ====== -->
+  <section id="home" class="view active">
+    <div class="daily-counsel">
+      <div class="counsel-label">CONSEJO DEL DÍA</div>
+      <div class="counsel-text" id="counsel-text">Cargando consejo...</div>
+    </div>
+
+    <div class="card">
+      <h3>🌟 Bienvenido a tu viaje</h3>
+      <p>Esta es tu academia completa de tarot. Aprendé desde los fundamentos hasta el nivel profesional, con asistente IA, tiradas interactivas, grimorio de rituales y biblioteca.</p>
+      <p style="text-align:center; margin-top:20px;">
+        <button class="btn-primary" data-view="courses">📚 Empezar a aprender</button>
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🔮 Consultá a Merlín</h3>
+      <p>Merlín es tu asistente IA especializado en tarot. Preguntale sobre el significado de cartas, rituales, combinaciones o cualquier duda que tengas.</p>
+      <p style="text-align:center; margin-top:20px;">
+        <button class="btn-secondary" data-view="chat">💬 Hablar con Merlín</button>
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🎴 Tirada del día</h3>
+      <p>Hacé una tirada interactiva de 1, 3 o 5 cartas con animación de flip e interpretación automática.</p>
+      <p style="text-align:center; margin-top:20px;">
+        <button class="btn-secondary" data-view="spread">🎴 Hacer tirada</button>
+      </p>
+    </div>
+  </section>
+
+  <!-- ====== CURSOS ====== -->
+  <section id="courses" class="view">
+    <h2 class="section-title">📚 Academia de Tarot</h2>
+    <p style="text-align:center; margin-bottom:20px; color:var(--text-muted);">
+      6 módulos · 40 lecciones · Tu progreso se guarda automáticamente
+    </p>
+    <div id="modules-container">
+      <div class="empty-state">
+        <div class="empty-emoji">⏳</div>
+        <p>Cargando módulos...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CARTAS ====== -->
+  <section id="tarot" class="view">
+    <h2 class="section-title">🃏 Las 78 Cartas</h2>
+
+    <div class="cards-toolbar">
+      <input type="text" id="card-search" placeholder="🔍 Buscar carta por nombre..." aria-label="Buscar carta">
+      <select id="card-filter" aria-label="Filtrar por palo">
+        <option value="all">Todos los palos</option>
+        <option value="major">Arcanos Mayores</option>
+        <option value="cups">🏆 Copas</option>
+        <option value="swords">⚔️ Espadas</option>
+        <option value="wands">🔥 Bastos</option>
+        <option value="pentacles">⭕ Pentáculos</option>
+      </select>
+    </div>
+
+    <div id="cards-grid" class="cards-grid">
+      <div class="empty-state">
+        <div class="empty-emoji">⏳</div>
+        <p>Cargando cartas...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== TIRADA ====== -->
+  <section id="spread" class="view">
+    <h2 class="section-title">🎴 Tirada Interactiva</h2>
+    <p style="text-align:center; margin-bottom:20px; color:var(--text-muted);">
+      Elegí un modo y hacé tu tirada con animación e interpretación
+    </p>
+
+    <div class="spread-modes" role="group" aria-label="Modos de tirada">
+      <button class="spread-mode-btn active" data-mode="1">🔮 1 carta<br><small>Carta del día</small></button>
+      <button class="spread-mode-btn" data-mode="3">🎴 3 cartas<br><small>Pasado/Presente/Futuro</small></button>
+      <button class="spread-mode-btn" data-mode="5">✨ 5 cartas<br><small>Tirada completa</small></button>
+    </div>
+
+    <div class="spread-area" id="spread-area">
+      <div class="empty-state" style="width:100%;">
+        <div class="empty-emoji">🎴</div>
+        <p>Tocá "Tirar cartas" para empezar</p>
+      </div>
+    </div>
+
+    <button class="btn-primary" id="draw-btn">🎴 Tirar cartas</button>
+
+    <div class="spread-interpretation" id="spread-interpretation">
+      <h4>🔮 Interpretación</h4>
+      <div id="interpretation-content"></div>
+    </div>
+  </section>
+
+  <!-- ====== VIDEOS ====== -->
+  <section id="videos" class="view">
+    <h2 class="section-title">▶️ Biblioteca de Videos</h2>
+
+    <div class="info-box">
+      <strong>💡 Cómo usar:</strong> Pegá abajo el link de YouTube que querés agregar a tu biblioteca. El sistema valida el link automáticamente y descarga la miniatura. <strong>NO inventes links</strong> — usá links reales de videos de tarot.
+    </div>
+
+    <div class="video-add-form">
+      <input type="text" id="video-url" placeholder="Pegá acá el link de YouTube (https://youtube.com/watch?v=...)" aria-label="URL de YouTube">
+      <select id="video-category" aria-label="Categoría del video">
+        <option value="Introducción">Introducción</option>
+        <option value="Arcanos">Arcanos</option>
+        <option value="Tiradas">Tiradas</option>
+        <option value="Rituales">Rituales</option>
+        <option value="Lecturas">Lecturas</option>
+        <option value="Otros">Otros</option>
+      </select>
+      <button class="btn-primary" id="add-video-btn" style="margin:0;">+ Agregar</button>
+    </div>
+
+    <div id="videos-grid" class="videos-grid">
+      <div class="empty-state" style="grid-column:1/-1;">
+        <div class="empty-emoji">📺</div>
+        <p>Aún no agregaste videos.<br>Pegá un link arriba para empezar tu biblioteca.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CHAT MERLÍN ====== -->
+  <section id="chat" class="view">
+    <h2 class="section-title">🔮 Merlín, tu asistente IA</h2>
+
+    <div class="info-box">
+      <strong>🤖 Sobre Merlín:</strong> Es un asistente místico especializado en tarot. Preguntale sobre cartas, tiradas, rituales, combinaciones o cualquier duda. Es paciente, sabio y respeta tu libre albedrío.
+    </div>
+
+    <div class="chat-container">
+      <div class="chat-header">
+        <div class="merlin-avatar">🔮</div>
+        <div>
+          <h3>Merlín</h3>
+          <p id="chat-status">En línea · Listo para ayudarte</p>
+        </div>
+      </div>
+      <div class="chat-messages" id="chat-messages">
+        <div class="chat-msg merlin">
+          🔮 Bienvenido, buscador. Soy Merlín, tu guía en el camino del tarot. ¿Sobre qué querés consultarme hoy?
+        </div>
+      </div>
+      <div class="chat-quick-replies" id="chat-quick-replies">
+        <button data-msg="¿Qué significa El Loco?">¿Qué significa El Loco?</button>
+        <button data-msg="¿Cómo hago una tirada de 3 cartas?">Tirada de 3 cartas</button>
+        <button data-msg="¿Qué ritual puedo hacer para amor?">Ritual para amor</button>
+        <button data-msg="¿Cómo elijo mi primer mazo?">Elegir mi mazo</button>
+        <button data-msg="¿Qué cartas son las más positivas?">Cartas más positivas</button>
+      </div>
+      <form class="chat-input-area" id="chat-form">
+        <input type="text" id="chat-input" placeholder="Escribí tu pregunta..." autocomplete="off" aria-label="Mensaje a Merlín">
+        <button type="submit" id="chat-send-btn" aria-label="Enviar">➤</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ====== GRIMORIO ====== -->
+  <section id="grimoire" class="view">
+    <h2 class="section-title">📜 Grimorio de Rituales</h2>
+
+    <div class="warning-box">
+      <strong>⚠️ Importante:</strong> Los rituales son prácticas tradicionales. Siempre respetá el libre albedrío, no dañes a otros y usá intenciones positivas. Si tenés problemas de salud mental, buscá ayuda profesional.
+    </div>
+
+    <p style="text-align:center; color:var(--text-muted);">Tocá un ritual para ver materiales, pasos y advertencias.</p>
+
+    <div id="rituals-grid" class="rituals-grid">
+      <div class="empty-state" style="grid-column:1/-1;">
+        <div class="empty-emoji">⏳</div>
+        <p>Cargando rituales...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== BIBLIOTECA ====== -->
+  <section id="library" class="view">
+    <h2 class="section-title">📖 Biblioteca</h2>
+    <p style="text-align:center; margin-bottom:20px; color:var(--text-muted);">
+      Libros recomendados para profundizar en el tarot
+    </p>
+
+    <div class="info-box">
+      <strong>📚 Sobre esta biblioteca:</strong> Los libros marcados como <em>verificado</em> son autores y obras reales. Los marcados como <em>placeholder</em> son espacios para que agregues tus propios libros. Editá <code>data/books.json</code> para personalizar.
+    </div>
+
+    <div id="books-list" class="books-list">
+      <div class="empty-state">
+        <div class="empty-emoji">⏳</div>
+        <p>Cargando biblioteca...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PROGRESO ====== -->
+  <section id="progress" class="view">
+    <h2 class="section-title">🏆 Tu Progreso</h2>
+
+    <div class="progress-stats" id="progress-stats">
+      <!-- generado por JS -->
+    </div>
+
+    <h3 style="margin-top:30px;">🎖️ Logros</h3>
+    <div class="achievements-grid" id="achievements-grid">
+      <!-- generado por JS -->
+    </div>
+
+    <div style="margin-top:30px; text-align:center;">
+      <button class="btn-secondary" id="export-progress">📥 Exportar progreso (JSON)</button>
+      <button class="btn-secondary" id="reset-progress" style="margin-left:10px; border-color:var(--danger); color:var(--danger);">🗑️ Reiniciar progreso</button>
+    </div>
+  </section>
+
+</div>
+
+<!-- MODAL GENÉRICO -->
+<div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true">
+  <div class="modal" id="modal">
+    <button class="modal-close" id="modal-close" aria-label="Cerrar">×</button>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+<!-- SCRIPTS -->
+<script src="scripts/progress.js"></script>
+<script src="scripts/courses.js"></script>
+<script src="scripts/tarot.js"></script>
+<script src="scripts/videos.js"></script>
+<script src="scripts/rituals.js"></script>
+<script src="scripts/library.js"></script>
+<script src="scripts/chat.js"></script>
+<script src="scripts/app.js"></script>
+
+</body>
+</html>
